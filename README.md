@@ -27,7 +27,7 @@ assets/<pkg>/           # 图标、LICENSE 等（spec 通过 raw.githubuserconte
 
 | 包名 | 版本 | 说明 |
 | --- | --- | --- |
-| kazumi | 2.4.6 | 二次元追番 |
+| kazumi | 2.4.7 | 二次元追番 |
 | hmcl | 3.17.2 | Minecraft 启动器 |
 | mgba | 0.10.5 | GBA/GB 模拟器 |
 | bilibili | 1.20.0 | Bilibili 客户端 |
@@ -37,7 +37,7 @@ assets/<pkg>/           # 图标、LICENSE 等（spec 通过 raw.githubuserconte
 | rime-ice | 2026.11.11 | 雾凇拼音 |
 | grub-btrfs | 4.14 | GRUB Btrfs 快照 |
 | waypaper | 2.9 | 壁纸管理器 |
-| wpets-bongocat | 6.2.0 | 键盘跟手猫咪挂件 |
+| wpets-bongocat | 6.2.1 | 键盘跟手猫咪挂件 |
 | hellwal | 1.0.9 | 终端取色 |
 | kde-material-you-colors | 2.3.0 | KDE Material You |
 | fcitx5-hud-paper | 1.0 | 自制 Hud Paper 主题（浅/深） |
@@ -45,7 +45,7 @@ assets/<pkg>/           # 图标、LICENSE 等（spec 通过 raw.githubuserconte
 | hyprwayland-scanner | 0.4.6 | wayland-scanner C++ 版（构建工具） |
 | hyprutils | 0.14.4 | Hyprland C++ 基础库 |
 | hyprlang | 0.6.8 | Hyprland 配置语言库 |
-| hyprgraphics | 0.6.0 | Hyprland 图像加载库 |
+| hyprgraphics | 0.7.0 | Hyprland 图像加载库 |
 | hypridle | 0.1.8 | Hyprland 闲置守护进程 |
 | hyprlock | 0.9.7 | Hyprland 锁屏 |
 | hyprpicker | 0.4.8 | Hyprland 取色器 |
@@ -53,22 +53,22 @@ assets/<pkg>/           # 图标、LICENSE 等（spec 通过 raw.githubuserconte
 | jetbrainsmono-nerd-fonts | 3.5.1 | JetBrainsMono 图标字体 |
 | python3-materialyoucolor | 3.1.0 | Material You 纯 Python 算法库 |
 | python3-screeninfo | 0.8.1 | 屏幕信息查询库 |
-| python3-imageio-ffmpeg | 0.8.1 | Python FFmpeg 封装（含静态二进制） |
-| sarasa-gothic-fonts | 1.0.43 | 更纱黑体 CJK 编程字体 |
+| python3-imageio-ffmpeg | 0.8.2 | Python FFmpeg 封装（含静态二进制） |
+| sarasa-gothic-fonts | 1.0.44 | 更纱黑体 CJK 编程字体 |
 | awww | 0.12.1 | Wayland 动态壁纸守护进程 |
 | starship | 1.27.0 | 极简快速的 shell 提示符 |
-| workbuddy | 5.6.2 | AI Agent 桌面应用 |
+| workbuddy | 5.11.6 | AI Agent 桌面应用 |
 | lxgw-wenkai | 1.530 | 霞鹜文楷 CJK 字体（常规+等宽） |
-| sarasa-mono-fonts | 1.0.43 | 更纱等宽 SC（+j/k/tc/hc/cl 子包） |
-| sarasa-term-fonts | 1.0.43 | 更纱终端 SC（+j/k/tc/hc/cl 子包） |
-| sarasa-all-fonts | 1.0.43 | 更纱全集单文件完整包 |
+| sarasa-mono-fonts | 1.0.44 | 更纱等宽 SC（+j/k/tc/hc/cl 子包） |
+| sarasa-term-fonts | 1.0.44 | 更纱终端 SC（+j/k/tc/hc/cl 子包） |
+| sarasa-all-fonts | 1.0.44 | 更纱全集单文件完整包 |
 | maple-mono-nf-cn | 7.9 | Maple 代码字体中文图标版 |
 | iosevka-term-nerd-fonts | 3.5.1 | Iosevka 终端图标字体（81 字形） |
 | iosevka-nerd-fonts | 3.5.1 | Iosevka 标准图标字体（81 字形） |
-| flclash | 0.9.4 | 跨平台代理客户端 |
+| flclash | 0.9.5 | 跨平台代理客户端 |
 | linglong-store | 3.7.0 | 玲珑应用商店社区版 |
 | lazycat-terminal | 1.1.12 | Hackable 终端模拟器（标签页/分屏/透明背景） |
-| gpu-screen-recorder | 6.1.7 | ShadowPlay 式 GPU 录屏 |
+| gpu-screen-recorder | 6.2.0 | ShadowPlay 式 GPU 录屏 |
 | ab-download-manager | 1.11.4 | 多线程下载管理器 |
 | babry | 0.2.1 | Wayland 智能选区截图 |
 | com.cmic.mcloud | 1.1.2 | 中国移动云盘桌面客户端 |
