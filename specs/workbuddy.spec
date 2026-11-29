@@ -3,13 +3,13 @@
 %global __arch_install_post %{nil}
 
 Name:           workbuddy
-Version:        5.6.2
+Version:        5.11.6
 Release:        1%{?dist}
 Summary:        WorkBuddy Desktop - AI Agent Desktop Application
 
 License:        Proprietary
 URL:            https://www.workbuddy.cn
-Source0:        https://download.codebuddy.cn/workbuddy/saas/linux-x64-rpm/WorkBuddy-linux-x64-rpm-5.6.2.40046327-c7b525f3.rpm
+Source0:        https://download.codebuddy.cn/workbuddy/saas/linux-x64-rpm/WorkBuddy-linux-x64-rpm-5.11.6.44396970-0f347fd9.rpm
 
 ExclusiveArch:  x86_64
 
@@ -66,5 +66,8 @@ gtk-update-icon-cache -q %{_datadir}/icons/hicolor 2>/dev/null || :
 %{_datadir}/icons/hicolor/*/apps/workbuddy.png
 
 %changelog
+* Sun Nov 29 2026 Maomaokuxs <biyuanh@qq.com> - 5.11.6-1
+- Update to 5.11.6
+
 * Sat Oct 17 2026 Maomaokuxs <biyuanh@qq.com> - 5.6.2-1
 - Initial package: repackage official Linux RPM (5.6.2.40046327), no program changes
