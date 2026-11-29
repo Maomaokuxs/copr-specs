@@ -1,5 +1,5 @@
 Name:           sarasa-term-fonts
-Version:        1.0.43
+Version:        1.0.44
 Release:        1%{?dist}
 Summary:        Sarasa Term CJK programming font (terminal)
 
@@ -89,6 +89,9 @@ done
 %{_datadir}/fonts/sarasa-term-cl/
 
 %changelog
+* Sun Nov 29 2026 Maomaokuxs <biyuanh@qq.com> - 1.0.44-1
+- Update to 1.0.44
+
 * Thu Nov 05 2026 Maomaokuxs <biyuanh@qq.com> - 1.0.43-1
 - Update to 1.0.43
 
