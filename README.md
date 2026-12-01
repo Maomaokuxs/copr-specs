@@ -30,7 +30,7 @@ assets/<pkg>/           # 图标、LICENSE 等（spec 通过 raw.githubuserconte
 | kazumi | 2.4.7 | 二次元追番 |
 | hmcl | 3.17.2 | Minecraft 启动器 |
 | mgba | 0.10.5 | GBA/GB 模拟器 |
-| bilibili | 1.20.0 | Bilibili 客户端 |
+| bilibili | 1.21.0 | Bilibili 客户端 |
 | miyu | 0.7.4 | 终端 AI 助手 |
 | splayer | 3.1.1 | 音乐播放器 |
 | splayer-next | 1.2.0 | 音乐播放器 |
