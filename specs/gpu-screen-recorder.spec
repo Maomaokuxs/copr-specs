@@ -52,6 +52,7 @@ setcap cap_sys_admin+ep %{_bindir}/gsr-kms-server || :
 
 %files
 %license LICENSE
+%{_licensedir}/%{name}/LICENSE-*
 %doc README.md
 %{_datadir}/gpu-screen-recorder
 %{_bindir}/gpu-screen-recorder
@@ -67,6 +68,7 @@ setcap cap_sys_admin+ep %{_bindir}/gsr-kms-server || :
 %changelog
 * Thu Dec 03 2026 Maomaokuxs <biyuanh@qq.com> - 6.2.1-1
 - Update to 6.2.1
+- Package additional upstream license files (LICENSE-*)
 
 * Sun Nov 29 2026 Maomaokuxs <biyuanh@qq.com> - 6.2.0-1
 - Update to 6.2.0
