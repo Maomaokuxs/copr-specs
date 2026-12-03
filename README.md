@@ -33,7 +33,7 @@ assets/<pkg>/           # 图标、LICENSE 等（spec 通过 raw.githubuserconte
 | bilibili | 1.21.0 | Bilibili 客户端 |
 | miyu | 0.7.4 | 终端 AI 助手 |
 | splayer | 3.1.1 | 音乐播放器 |
-| splayer-next | 1.2.0 | 音乐播放器 |
+| splayer-next | 1.2.1 | 音乐播放器 |
 | rime-ice | 2026.11.11 | 雾凇拼音 |
 | grub-btrfs | 4.14 | GRUB Btrfs 快照 |
 | waypaper | 2.9 | 壁纸管理器 |
@@ -68,9 +68,9 @@ assets/<pkg>/           # 图标、LICENSE 等（spec 通过 raw.githubuserconte
 | flclash | 0.9.5 | 跨平台代理客户端 |
 | linglong-store | 3.7.0 | 玲珑应用商店社区版 |
 | lazycat-terminal | 1.1.12 | Hackable 终端模拟器（标签页/分屏/透明背景） |
-| gpu-screen-recorder | 6.2.0 | ShadowPlay 式 GPU 录屏 |
+| gpu-screen-recorder | 6.2.1 | ShadowPlay 式 GPU 录屏 |
 | ab-download-manager | 1.11.4 | 多线程下载管理器 |
-| babry | 0.2.1 | Wayland 智能选区截图 |
+| babry | 0.3.1 | Wayland 智能选区截图 |
 | com.cmic.mcloud | 1.1.2 | 中国移动云盘桌面客户端 |
 | escrcpy | 3.3.1 | scrcpy 图形界面客户端 |
 | fcitx5-wetypex | 3.0.1.684 | WeTypeX 输入法（微信输入法 Linux 适配） |
