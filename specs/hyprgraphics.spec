@@ -1,5 +1,5 @@
 Name:           hyprgraphics
-Version:        0.7.0
+Version:        0.8.0
 Release:        1%{?dist}
 Summary:        Hyprland graphics / image loading library
 
@@ -12,6 +12,7 @@ BuildRequires:  gcc-c++
 BuildRequires:  libglvnd-devel
 BuildRequires:  mesa-libEGL-devel
 BuildRequires:  pkgconfig(cairo)
+BuildRequires:  pkgconfig(giflib)
 BuildRequires:  pkgconfig(hyprutils)
 BuildRequires:  pkgconfig(libdrm)
 BuildRequires:  pkgconfig(libheif)
@@ -56,6 +57,9 @@ Headers and pkg-config file for developing against hyprgraphics.
 %{_libdir}/pkgconfig/hyprgraphics.pc
 
 %changelog
+* Sun Dec 06 2026 Maomaokuxs <biyuanh@qq.com> - 0.8.0-1
+- Update to 0.8.0
+
 * Sun Nov 29 2026 Maomaokuxs <biyuanh@qq.com> - 0.7.0-1
 - Update to 0.7.0
 

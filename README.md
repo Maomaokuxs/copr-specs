@@ -45,7 +45,7 @@ assets/<pkg>/           # 图标、LICENSE 等（spec 通过 raw.githubuserconte
 | hyprwayland-scanner | 0.4.6 | wayland-scanner C++ 版（构建工具） |
 | hyprutils | 0.14.4 | Hyprland C++ 基础库 |
 | hyprlang | 0.6.8 | Hyprland 配置语言库 |
-| hyprgraphics | 0.7.0 | Hyprland 图像加载库 |
+| hyprgraphics | 0.8.0 | Hyprland 图像加载库 |
 | hypridle | 0.1.8 | Hyprland 闲置守护进程 |
 | hyprlock | 0.9.7 | Hyprland 锁屏 |
 | hyprpicker | 0.4.8 | Hyprland 取色器 |
