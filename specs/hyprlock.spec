@@ -34,7 +34,7 @@ hyprlock is Hyprland's GPU-accelerated screen locker with
 blur, background images, and per-monitor input fields.
 
 %prep
-%autosetup -n hyprlock-%{version}
+%autosetup -p1 -n hyprlock-%{version}
 
 %build
 %cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF
