@@ -5,15 +5,22 @@
 
 Name:           flclash
 Version:        0.9.5
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Cross-platform proxy client built with Flutter
 
 License:        GPL-3.0-only
 URL:            https://github.com/chen08209/FlClash
 Source0:        https://github.com/chen08209/FlClash/releases/download/v%{version}/FlClash-%{version}-linux-amd64.rpm
+Source1:        https://raw.githubusercontent.com/Maomaokuxs/copr-specs/main/assets/flclash/flclash-tun.te
 Source2:        https://raw.githubusercontent.com/chen08209/FlClash/main/LICENSE#/LICENSE
+Source3:        https://raw.githubusercontent.com/Maomaokuxs/copr-specs/main/assets/flclash/99-flclash-tun.rules
+Source4:        https://raw.githubusercontent.com/Maomaokuxs/copr-specs/main/assets/flclash/flclash-tun-rule.sh
 
 BuildRequires:  desktop-file-utils
+BuildRequires:  selinux-policy-devel
+
+Requires:       policycoreutils
+Requires:       iproute
 
 %description
 FlClash is a cross-platform proxy client (Clash/Mihomo front-end)
@@ -29,6 +36,8 @@ cd %{name}-%{version}
 rpm2cpio %{SOURCE0} | cpio -idm
 
 %build
+checkmodule -M -m -o flclash-tun.mod %{SOURCE1}
+semodule_package -o flclash-tun.pp -m flclash-tun.mod
 
 %install
 mkdir -p %{buildroot}%{_libdir}/flclash %{buildroot}%{_bindir} %{buildroot}%{_datadir}
@@ -39,9 +48,22 @@ ln -s %{_libdir}/flclash/FlClash %{buildroot}%{_bindir}/FlClash
 cp -a %{name}-%{version}/usr/share/applications %{buildroot}%{_datadir}/
 cp -a %{name}-%{version}/usr/share/pixmaps %{buildroot}%{_datadir}/
 cp -a %{name}-%{version}/usr/share/metainfo %{buildroot}%{_datadir}/
+# SELinux 策略 + udev 规则 + TUN 路由补丁（Fedora 适配）
+mkdir -p %{buildroot}%{_datadir}/selinux/packages %{buildroot}%{_sysconfdir}/udev/rules.d %{buildroot}%{_libexecdir}/flclash
+install -m 644 flclash-tun.pp %{buildroot}%{_datadir}/selinux/packages/flclash-tun.pp
+install -m 644 %{SOURCE3} %{buildroot}%{_sysconfdir}/udev/rules.d/99-flclash-tun.rules
+install -m 755 %{SOURCE4} %{buildroot}%{_libexecdir}/flclash/flclash-tun-rule.sh
 
 %check
 desktop-file-validate %{buildroot}%{_datadir}/applications/FlClash.desktop
+
+%post
+semodule -i %{_datadir}/selinux/packages/flclash-tun.pp 2>/dev/null || :
+udevadm control --reload-rules 2>/dev/null || :
+%postun
+if [ $1 -eq 0 ]; then
+    semodule -r flclash-tun 2>/dev/null || :
+fi
 
 %files
 %license LICENSE
@@ -50,8 +72,14 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/FlClash.desktop
 %{_datadir}/applications/FlClash.desktop
 %{_datadir}/pixmaps/FlClash.png
 %{_datadir}/metainfo/
+%{_datadir}/selinux/packages/flclash-tun.pp
+%{_sysconfdir}/udev/rules.d/99-flclash-tun.rules
+%{_libexecdir}/flclash/
 
 %changelog
+* Sun Dec 06 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.5-2
+- Add SELinux policy module (flclash-tun) and udev rule for TUN mode on Fedora
+
 * Sun Nov 29 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.5-1
 - Update to 0.9.5
 

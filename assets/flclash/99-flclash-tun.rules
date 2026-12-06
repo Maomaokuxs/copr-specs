@@ -1,0 +1,1 @@
+ACTION=="add", SUBSYSTEM=="net", NAME=="FlClash", RUN+="/usr/libexec/flclash/flclash-tun-rule.sh"
