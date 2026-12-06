@@ -6,6 +6,7 @@ Summary:        Hyprland screen locker
 License:        BSD-3-Clause
 URL:            https://github.com/hyprwm/hyprlock
 Source0:        https://github.com/hyprwm/hyprlock/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
+Patch0:         https://raw.githubusercontent.com/Maomaokuxs/rpmbuild/main/assets/hyprlock/hyprlock-0.9.7-hyprgraphics08.patch
 
 BuildRequires:  cmake
 BuildRequires:  gcc-c++
@@ -51,6 +52,7 @@ blur, background images, and per-monitor input fields.
 %changelog
 * Sun Dec 06 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.7-4
 - Rebuild for hyprgraphics 0.8.0 (soname .so.6 -> .so.7)
+- Backport upstream namespace fix for hyprgraphics 0.8.0 (commit 5a8cc09)
 
 * Sun Nov 29 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.7-3
 - Rebuild for hyprgraphics 0.7.0 (soname .so.5 -> .so.6)
