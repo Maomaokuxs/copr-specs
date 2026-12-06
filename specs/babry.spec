@@ -1,6 +1,6 @@
 Name:           babry
 Version:        0.4.1
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Smart boundary-aware screenshot tool for Linux Wayland
 
 License:        Apache-2.0
@@ -13,10 +13,17 @@ Requires:       fontconfig
 Requires:       libxkbcommon
 Requires:       libwayland-client
 
+Conflicts:      babry-gui
+
 BuildRequires:  curl
 
 %description
 Babry is a smart boundary-aware screenshot tool for Linux Wayland.
+
+This is the native screenshot editor and CLI only, without the GUI
+workbench. For the full version with the GPUI graphical workbench
+(babry --gui / --settings) and the desktop entry, install babry-gui
+instead.
 
 %prep
 curl -sL -o babry-amd64-linux https://github.com/kregonia/babry/releases/download/v%{version}/babry-amd64-linux-v%{version}
@@ -33,6 +40,10 @@ install -Dm644 %{SOURCE0} %{buildroot}%{_licensedir}/%{name}/LICENSE
 %{_licensedir}/%{name}/LICENSE
 
 %changelog
+* Sun Dec 06 2026 Maomaokuxs <biyuanh@qq.com> - 0.4.1-2
+- Split the GUI workbench into the separate babry-gui package (this
+  package now conflicts with it)
+
 * Sun Dec 06 2026 Maomaokuxs <biyuanh@qq.com> - 0.4.1-1
 - Update to 0.4.1
 
