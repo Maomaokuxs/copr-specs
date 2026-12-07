@@ -56,7 +56,7 @@ assets/<pkg>/           # 图标、LICENSE 等（spec 通过 raw.githubuserconte
 | python3-imageio-ffmpeg | 0.8.2 | Python FFmpeg 封装（含静态二进制） |
 | sarasa-gothic-fonts | 1.0.44 | 更纱黑体 CJK 编程字体 |
 | awww | 0.12.1 | Wayland 动态壁纸守护进程 |
-| starship | 1.27.0 | 极简快速的 shell 提示符 |
+| starship | 1.28.0 | 极简快速的 shell 提示符 |
 | workbuddy | 5.11.8 | AI Agent 桌面应用 |
 | lxgw-wenkai | 1.530 | 霞鹜文楷 CJK 字体（常规+等宽） |
 | sarasa-mono-fonts | 1.0.44 | 更纱等宽 SC（+j/k/tc/hc/cl 子包） |

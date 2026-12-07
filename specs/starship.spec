@@ -1,6 +1,6 @@
 Name:           starship
-Version:        1.27.0
-Release:        2%{?dist}
+Version:        1.28.0
+Release:        1%{?dist}
 Summary:        Minimal, fast, customizable shell prompt
 
 License:        ISC
@@ -40,6 +40,8 @@ mkdir -p %{buildroot}%{_datadir}/fish/vendor_completions.d
 %{_datadir}/fish/vendor_completions.d/%{name}.fish
 
 %changelog
+* Mon Dec 07 2026 Maomaokuxs <biyuanh@qq.com> - 1.28.0-1
+- Update to 1.28.0
 * Tue Nov 10 2026 Maomaokuxs <biyuanh@qq.com> - 1.27.0-2
 - Rebuild to match installed release (drop ackerman/nexus)
 * Sun Oct 18 2026 Wed Sep 23 2026 Maomaokuxs - 1.27.0-1
