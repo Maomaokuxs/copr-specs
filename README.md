@@ -81,6 +81,7 @@ assets/<pkg>/           # 图标、LICENSE 等（spec 通过 raw.githubuserconte
 | python3-pywal16 | 3.8.15 | 配色方案生成切换 |
 | wallust | 3.5.2 | 壁纸取色配色生成（pywal 替代） |
 | wps-office | 12.1.2.29183 | WPS Office 办公套件 |
+| huehub | 0.1.0 | 壁纸取色输出调色板 |
 
 ## 许可
 
