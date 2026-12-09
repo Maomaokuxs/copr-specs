@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           rime-ice
-Version:        2026.12.07
+Version:        2026.12.08
 Release:        1%{?dist}
 Summary:        Simplified Chinese input schema for Rime (Wusong Pinyin)
 
@@ -61,6 +61,8 @@ fi
 %{_bindir}/rime-ice-enable
 
 %changelog
+* Wed Dec 09 2026 Maomaokuxs <biyuanh@qq.com> - 2026.12.08-1
+- Update nightly snapshot to 2026.12.08
 * Mon Dec 07 2026 Maomaokuxs <biyuanh@qq.com> - 2026.12.07-1
 - Update nightly snapshot to 2026.12.07
 * Sun Dec 06 2026 Maomaokuxs <biyuanh@qq.com> - 2026.12.04-1
