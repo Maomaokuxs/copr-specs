@@ -41,7 +41,7 @@ assets/<pkg>/           # 图标、LICENSE 等（spec 通过 raw.githubuserconte
 | hellwal | 1.0.9 | 终端取色 |
 | kde-material-you-colors | 2.3.0 | KDE Material You |
 | fcitx5-hud-paper | 1.0 | 自制 Hud Paper 主题（浅/深） |
-| biyuan-niri-config | 20260922 | niri 桌面配置模板+部署脚本 |
+| biyuan-niri-config | 20261210 | niri 桌面配置模板+部署脚本 |
 | hyprwayland-scanner | 0.4.6 | wayland-scanner C++ 版（构建工具） |
 | hyprutils | 0.14.5 | Hyprland C++ 基础库 |
 | hyprlang | 0.6.8 | Hyprland 配置语言库 |

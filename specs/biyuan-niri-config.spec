@@ -1,15 +1,13 @@
-%global commit 6b4bb2b8b75bf2b5890ad83f0e1bd2948378a7fe
-
 Name:           biyuan-niri-config
-Version:        20260922
-Release:        2%{?dist}
+Version:        20261210
+Release:        1%{?dist}
 Summary:        Biyuan niri desktop environment configs
 
 License:        MIT
 URL:            https://github.com/Maomaokuxs/Biyuan-niri-desktop
-# Pinned commit of Biyuan-niri-desktop (no tags yet).
-# Bump Version (date) + %%commit together on updates.
-Source0:        https://github.com/Maomaokuxs/Biyuan-niri-desktop/archive/%{commit}/%{name}-%{version}.tar.gz
+# Version = tag date of Biyuan-niri-desktop (e.g. 20261210).
+# Bump Version to the new tag on updates.
+Source0:        https://github.com/Maomaokuxs/Biyuan-niri-desktop/archive/%{version}/%{name}-%{version}.tar.gz
 
 BuildArch:      noarch
 Requires:       stow
@@ -23,7 +21,7 @@ biyuan-niri-deploy as your user to link them into $HOME
 (existing files are backed up first).
 
 %prep
-%setup -q -n Biyuan-niri-desktop-%{commit}
+%setup -q -n Biyuan-niri-desktop-%{version}
 
 %build
 
@@ -76,6 +74,8 @@ echo "Biyuan niri desktop installed. Run 'biyuan-niri-deploy' as your user,"
 echo "then log into a niri session (first login initializes wallpaper/theme)."
 
 %changelog
+* Thu Dec 10 2026 Maomaokuxs <biyuanh@qq.com> - 20261210-1
+- Sync desktop configs to 20261210 (tag 20261210)
 * Tue Nov 10 2026 Maomaokuxs <biyuanh@qq.com> - 20260922-2
 - Update pinned commit after history rewrite
 * Tue Sep 22 2026 Maomaokuxs <biyuanh@qq.com> - 20260922-1
