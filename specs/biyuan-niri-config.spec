@@ -1,6 +1,6 @@
 Name:           biyuan-niri-config
 Version:        20261210
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Biyuan niri desktop environment configs
 
 License:        MIT
@@ -11,14 +11,16 @@ Source0:        https://github.com/Maomaokuxs/Biyuan-niri-desktop/archive/%{vers
 
 BuildArch:      noarch
 Requires:       stow
+Requires:       by-mgr
 
 %description
 Config templates and wallpapers for the Biyuan niri desktop
 (niri + quickshell bar, waybar fallback, mako, rofi, kitty,
 fastfetch, starship, waypaper, hypridle/hyprlock, xdg-desktop-portal).
-Files live under %{_datadir}/biyuan-niri-desktop/; run
-biyuan-niri-deploy as your user to link them into $HOME
-(existing files are backed up first).
+Files live under %{_datadir}/biyuan-niri-desktop/; deploy them with
+by-mgr (by-mgr where %{_datadir}/biyuan-niri-desktop, then
+by-mgr deploy stow|local). The .by-mgr-root marker makes this
+directory a valid by-mgr repo.
 
 %prep
 %setup -q -n Biyuan-niri-desktop-%{version}
@@ -28,13 +30,11 @@ biyuan-niri-deploy as your user to link them into $HOME
 %install
 mkdir -p %{buildroot}%{_datadir}/biyuan-niri-desktop
 cp -a dotfiles wallpapers %{buildroot}%{_datadir}/biyuan-niri-desktop/
-mkdir -p %{buildroot}%{_bindir}
-install -m 755 packaging/biyuan-niri-deploy %{buildroot}%{_bindir}/biyuan-niri-deploy
+touch %{buildroot}%{_datadir}/biyuan-niri-desktop/.by-mgr-root
 
 %files
 %license LICENSE
 %{_datadir}/biyuan-niri-desktop/
-%{_bindir}/biyuan-niri-deploy
 
 %package -n biyuan-niri-desktop
 Summary:        Biyuan niri desktop environment (meta package)
@@ -64,16 +64,22 @@ Recommends:     fcitx5
 Meta package pulling in everything for the Biyuan niri desktop.
 Hard requirements come from Fedora official repos; Recommends
 cover third-party repos (terra, eddievs/hyprland, biyuan/software)
-and are skipped silently when unavailable. After install, run
-biyuan-niri-deploy as your user, then log into a niri session.
+and are skipped silently when unavailable. After install, deploy
+with by-mgr (by-mgr where %{_datadir}/biyuan-niri-desktop, then
+by-mgr deploy stow|local), then log into a niri session.
 
 %files -n biyuan-niri-desktop
 
 %post -n biyuan-niri-desktop
-echo "Biyuan niri desktop installed. Run 'biyuan-niri-deploy' as your user,"
+echo "Biyuan niri desktop installed. Deploy with by-mgr:"
+echo "  by-mgr where /usr/share/biyuan-niri-desktop"
+echo "  by-mgr deploy stow   (or: by-mgr deploy local)"
 echo "then log into a niri session (first login initializes wallpaper/theme)."
 
 %changelog
+* Thu Dec 10 2026 Maomaokuxs <biyuanh@qq.com> - 20261210-2
+- Drop biyuan-niri-deploy (deploy via by-mgr instead); Require by-mgr;
+  add .by-mgr-root marker so the RPM path is a valid by-mgr repo
 * Thu Dec 10 2026 Maomaokuxs <biyuanh@qq.com> - 20261210-1
 - Sync desktop configs to 20261210 (tag 20261210)
 * Tue Nov 10 2026 Maomaokuxs <biyuanh@qq.com> - 20260922-2
