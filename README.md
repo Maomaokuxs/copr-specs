@@ -48,7 +48,7 @@ assets/<pkg>/           # 图标、LICENSE 等（spec 通过 raw.githubuserconte
 | hyprlang | 0.6.8 | Hyprland 配置语言库 |
 | hyprgraphics | 0.8.0 | Hyprland 图像加载库 |
 | hypridle | 0.1.8 | Hyprland 闲置守护进程 |
-| hyprlock | 0.9.7 | Hyprland 锁屏 |
+| hyprlock | 0.9.8 | Hyprland 锁屏 |
 | hyprpicker | 0.4.8 | Hyprland 取色器 |
 | hyprland-protocols | 0.8.0 | Hyprland Wayland 协议扩展 |
 | jetbrainsmono-nerd-fonts | 3.5.1 | JetBrainsMono 图标字体 |

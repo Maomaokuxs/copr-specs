@@ -1,12 +1,11 @@
 Name:           hyprlock
-Version:        0.9.7
-Release:        4%{?dist}
+Version:        0.9.8
+Release:        1%{?dist}
 Summary:        Hyprland screen locker
 
 License:        BSD-3-Clause
 URL:            https://github.com/hyprwm/hyprlock
 Source0:        https://github.com/hyprwm/hyprlock/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
-Patch0:         https://raw.githubusercontent.com/Maomaokuxs/rpmbuild/main/assets/hyprlock/hyprlock-0.9.7-hyprgraphics08.patch
 
 BuildRequires:  cmake
 BuildRequires:  gcc-c++
@@ -34,7 +33,7 @@ hyprlock is Hyprland's GPU-accelerated screen locker with
 blur, background images, and per-monitor input fields.
 
 %prep
-%autosetup -p1 -n hyprlock-%{version}
+%autosetup -n hyprlock-%{version}
 
 %build
 %cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF
@@ -50,6 +49,10 @@ blur, background images, and per-monitor input fields.
 %{_datadir}/hypr/hyprlock.conf
 
 %changelog
+* Fri Dec 11 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.8-1
+- Update to 0.9.8
+- Drop hyprgraphics 0.8.0 namespace patch (merged upstream in 0.9.8)
+
 * Sun Dec 06 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.7-4
 - Rebuild for hyprgraphics 0.8.0 (soname .so.6 -> .so.7)
 - Backport upstream namespace fix for hyprgraphics 0.8.0 (commit 5a8cc09)
