@@ -69,7 +69,7 @@ assets/<pkg>/           # 图标、LICENSE 等（spec 通过 raw.githubuserconte
 | flclash | 0.9.5 | 跨平台代理客户端 |
 | linglong-store | 3.7.0 | 玲珑应用商店社区版 |
 | lazycat-terminal | 1.1.12 | Hackable 终端模拟器（标签页/分屏/透明背景） |
-| gpu-screen-recorder | 6.2.1 | ShadowPlay 式 GPU 录屏 |
+| gpu-screen-recorder | 6.2.2 | ShadowPlay 式 GPU 录屏 |
 | ab-download-manager | 1.11.4 | 多线程下载管理器 |
 | babry | 0.5.0 | Wayland 智能选区截图 |
 | babry-gui | 0.5.0 | Wayland 智能选区截图（带 GUI 工作台） |

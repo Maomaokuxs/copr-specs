@@ -1,11 +1,11 @@
 Name:           gpu-screen-recorder
-Version:        6.2.1
+Version:        6.2.2
 Release:        1%{?dist}
 Summary:        ShadowPlay-like GPU screen recorder for Linux
 
 License:        GPL-3.0-only
 URL:            https://git.dec05eba.com/gpu-screen-recorder/about
-Source0:        https://dec05eba.com/snapshot/gpu-screen-recorder.git.r1564.663efa8.tar.gz#/%{name}-%{version}.tar.gz
+Source0:        https://dec05eba.com/snapshot/gpu-screen-recorder.git.r1566.b8633f7.tar.gz#/%{name}-%{version}.tar.gz
 
 BuildRequires:  gcc
 BuildRequires:  gcc-c++
@@ -66,6 +66,9 @@ setcap cap_sys_admin+ep %{_bindir}/gsr-kms-server || :
 %{_mandir}/man1/gsr-cli.1*
 
 %changelog
+* Fri Dec 11 2026 Maomaokuxs <biyuanh@qq.com> - 6.2.2-1
+- Update to 6.2.2
+
 * Thu Dec 03 2026 Maomaokuxs <biyuanh@qq.com> - 6.2.1-1
 - Update to 6.2.1
 - Package additional upstream license files (LICENSE-*)
