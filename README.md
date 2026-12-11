@@ -31,7 +31,7 @@ assets/<pkg>/           # 图标、LICENSE 等（spec 通过 raw.githubuserconte
 | hmcl | 3.17.3 | Minecraft 启动器 |
 | mgba | 0.10.5 | GBA/GB 模拟器 |
 | bilibili | 1.21.0 | Bilibili 客户端 |
-| miyu | 0.7.4 | 终端 AI 助手 |
+| miyu | 2026.12.0 | 终端 AI 助手 |
 | splayer | 3.1.1 | 音乐播放器 |
 | splayer-next | 1.2.1 | 音乐播放器 |
 | rime-ice | 2026.12.08 | 雾凇拼音 |
