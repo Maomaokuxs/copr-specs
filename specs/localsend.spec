@@ -4,7 +4,7 @@
 %global __provides_exclude ^(%{_libdir}/%{name}/.*\\.so)
 
 Name:           localsend
-Version:        1.19.0
+Version:        1.19.1
 Release:        1%{?dist}
 Summary:        Open source cross-platform alternative to AirDrop
 
@@ -59,6 +59,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/org.localsend.localse
 %{_datadir}/icons/hicolor/
 
 %changelog
+* Mon Dec 14 2026 Maomaokuxs <biyuanh@qq.com> - 1.19.1-1
+- Update to 1.19.1
+
 * Wed Nov 25 2026 Maomaokuxs <biyuanh@qq.com> - 1.19.0-1
 - Update to 1.19.0
 
