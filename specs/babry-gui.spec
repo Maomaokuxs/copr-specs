@@ -1,5 +1,5 @@
 Name:           babry-gui
-Version:        0.5.0
+Version:        0.6.3
 Release:        1%{?dist}
 Summary:        Smart boundary-aware screenshot tool for Linux Wayland (with GUI workbench)
 
@@ -59,6 +59,9 @@ install -Dm644 full/licenses/gpui/LICENSE-APACHE %{buildroot}%{_licensedir}/%{na
 %{_licensedir}/%{name}/LICENSE-APACHE
 
 %changelog
+* Mon Dec 14 2026 Maomaokuxs <biyuanh@qq.com> - 0.6.3-1
+- Update to 0.6.3
+
 * Fri Dec 11 2026 Maomaokuxs <biyuanh@qq.com> - 0.5.0-1
 - Update to 0.5.0
 
