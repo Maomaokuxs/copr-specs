@@ -1,5 +1,5 @@
 Name:           babry
-Version:        0.6.3
+Version:        0.6.4
 Release:        1%{?dist}
 Summary:        Smart boundary-aware screenshot tool for Linux Wayland
 
@@ -40,6 +40,9 @@ install -Dm644 %{SOURCE0} %{buildroot}%{_licensedir}/%{name}/LICENSE
 %{_licensedir}/%{name}/LICENSE
 
 %changelog
+* Wed Dec 16 2026 Maomaokuxs <biyuanh@qq.com> - 0.6.4-1
+- Update to 0.6.4
+
 * Mon Dec 14 2026 Maomaokuxs <biyuanh@qq.com> - 0.6.3-1
 - Update to 0.6.3
 
