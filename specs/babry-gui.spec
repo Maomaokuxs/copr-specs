@@ -1,5 +1,5 @@
 Name:           babry-gui
-Version:        0.6.4
+Version:        0.7.1
 Release:        1%{?dist}
 Summary:        Smart boundary-aware screenshot tool for Linux Wayland (with GUI workbench)
 
@@ -46,6 +46,10 @@ install -Dm644 full/systemd/babry.slice %{buildroot}%{_prefix}/lib/systemd/user/
 install -Dm644 full/systemd/babry-background.slice %{buildroot}%{_prefix}/lib/systemd/user/babry-background.slice
 install -Dm644 %{SOURCE0} %{buildroot}%{_licensedir}/%{name}/LICENSE
 install -Dm644 full/licenses/gpui/LICENSE-APACHE %{buildroot}%{_licensedir}/%{name}/LICENSE-APACHE
+# 0.7 起默认 HUD/工作台拆成主题包，程序在 /usr/share/babry/themes 下发现
+install -Dm644 full/bin/themes/default/theme.toml %{buildroot}%{_datadir}/babry/themes/default/theme.toml
+install -Dm755 full/bin/themes/default/libbabry_hud.so %{buildroot}%{_datadir}/babry/themes/default/libbabry_hud.so
+ln -s %{_libexecdir}/babry/babry-gui %{buildroot}%{_datadir}/babry/themes/default/console
 
 %files
 %{_bindir}/babry
@@ -57,8 +61,13 @@ install -Dm644 full/licenses/gpui/LICENSE-APACHE %{buildroot}%{_licensedir}/%{na
 %{_prefix}/lib/systemd/user/babry-background.slice
 %{_licensedir}/%{name}/LICENSE
 %{_licensedir}/%{name}/LICENSE-APACHE
+%{_datadir}/babry/themes/
 
 %changelog
+* Thu Dec 17 2026 Maomaokuxs <biyuanh@qq.com> - 0.7.1-1
+- Update to 0.7.1
+- Install the default HUD/console theme to /usr/share/babry/themes
+
 * Wed Dec 16 2026 Maomaokuxs <biyuanh@qq.com> - 0.6.4-1
 - Update to 0.6.4
 
