@@ -1,5 +1,5 @@
 Name:           miyu
-Version:        2026.12.1
+Version:        2026.12.2
 Release:        1%{?dist}
 Summary:        2D anime-style AI assistant in your terminal
 License:        AGPL-3.0-or-later
@@ -57,6 +57,9 @@ install -m 644 usr/share/mime/packages/miyu.xml %{buildroot}%{_datadir}/mime/pac
 %{_datadir}/mime/packages/miyu.xml
 
 %changelog
+* Thu Dec 17 2026 Maomaokuxs <biyuanh@qq.com> - 2026.12.2-1
+- Update to 2026.12.2
+
 * Mon Dec 14 2026 Maomaokuxs <biyuanh@qq.com> - 2026.12.1-1
 - Update to 2026.12.1
 
