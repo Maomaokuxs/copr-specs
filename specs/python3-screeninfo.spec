@@ -10,7 +10,7 @@ Source0:        https://files.pythonhosted.org/packages/d0/77/9e360ed049fc21a681
 BuildArch:      noarch
 BuildRequires:  python3-devel
 BuildRequires:  python3-pip
-BuildRequires:  python3-poetry-core
+BuildRequires:  python3-uv-build
 
 %description
 Screeninfo fetches the location and size of physical screens,
@@ -32,7 +32,7 @@ a helper dependency for wallpaper and display tooling.
 
 %changelog
 * Fri Dec 18 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.0-1
-- Update to 0.9.0
+- Update to 0.9.0 (upstream switched build backend to uv_build)
 
 * Wed Sep 23 2026 Maomaokuxs <biyuanh@qq.com> - 0.8.1-1
 - Initial package (clone terra's package into biyuan/software)
