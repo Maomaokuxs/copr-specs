@@ -3,7 +3,7 @@
 %global __requires_exclude ^(libmpv|libflutter|libdart|libapp).*
 
 Name:           bilibili
-Version:        1.21.1
+Version:        1.21.2
 Release:        1%{?dist}
 Summary:        Bilibili desktop client for Linux
 
@@ -11,7 +11,7 @@ Summary:        Bilibili desktop client for Linux
 # 故本包标记为 Proprietary（见上游 README 免责声明）。
 License:        MIT
 URL:            https://github.com/msojocs/bilibili-linux
-Source0:        https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/bilibili-v1.21.1-1-x64.tar.gz
+Source0:        https://github.com/msojocs/bilibili-linux/releases/download/v1.21.2-1/bilibili-v1.21.2-1-x64.tar.gz
 Source1:        https://raw.githubusercontent.com/Maomaokuxs/rpmbuild/main/assets/bilibili/bilibili-icon.png
 Source2:        https://raw.githubusercontent.com/msojocs/bilibili-linux/master/license#/LICENSE
 
@@ -64,6 +64,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/icons/hicolor/256x256/apps/%{name}.png
 
 %changelog
+* Fri Dec 18 2026 Maomaokuxs <biyuanh@qq.com> - 1.21.2-1
+- Update to upstream v1.21.2-1
+
 * Mon Dec 14 2026 Maomaokuxs <biyuanh@qq.com> - 1.21.1-1
 - Update to upstream v1.21.1-1
 
