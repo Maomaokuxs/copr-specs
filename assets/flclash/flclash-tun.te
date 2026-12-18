@@ -1,7 +1,8 @@
 
-module flclash-tun 1.0;
+module flclash-tun 1.1;
 
 require {
+	type http_cache_port_t;
 	type us_cli_port_t;
 	type ephemeral_port_t;
 	type http_port_t;
@@ -41,3 +42,6 @@ allow init_t unreserved_port_t:tcp_socket name_connect;
 
 #!!!! This avc is allowed in the current policy
 allow init_t us_cli_port_t:tcp_socket name_connect;
+
+# Proxy nodes may listen on 8080 and similar http_cache ports.
+allow init_t http_cache_port_t:tcp_socket name_connect;

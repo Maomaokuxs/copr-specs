@@ -4,8 +4,8 @@
 %global __provides_exclude ^(%{_datadir}/%{name}/.*\\.so)
 
 Name:           flclash
-Version:        0.9.5
-Release:        2%{?dist}
+Version:        0.9.6
+Release:        1%{?dist}
 Summary:        Cross-platform proxy client built with Flutter
 
 License:        GPL-3.0-only
@@ -77,6 +77,11 @@ fi
 %{_libexecdir}/flclash/
 
 %changelog
+* Fri Dec 18 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.6-1
+- Update to 0.9.6
+- Allow FlClashCore (init_t) name_connect to http_cache ports (e.g. 8080)
+  so proxy nodes on those ports are not blocked by SELinux
+
 * Sun Dec 06 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.5-2
 - Add SELinux policy module (flclash-tun) and udev rule for TUN mode on Fedora
 
