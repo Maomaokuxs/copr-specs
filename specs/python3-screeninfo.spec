@@ -1,11 +1,11 @@
 Name:           python3-screeninfo
-Version:        0.8.1
+Version:        0.9.0
 Release:        1%{?dist}
 Summary:        Fetch location and size of physical screens
 
 License:        MIT
 URL:            https://github.com/rr-/screeninfo
-Source0:        https://files.pythonhosted.org/packages/ec/bb/e69e5e628d43f118e0af4fc063c20058faa8635c95a1296764acc8167e27/screeninfo-%{version}.tar.gz
+Source0:        https://files.pythonhosted.org/packages/d0/77/9e360ed049fc21a6818615786f3008269c246f9add03562e1da915d24443/screeninfo-%{version}.tar.gz
 
 BuildArch:      noarch
 BuildRequires:  python3-devel
@@ -31,5 +31,8 @@ a helper dependency for wallpaper and display tooling.
 %{python3_sitelib}/screeninfo-%{version}*.dist-info/
 
 %changelog
+* Fri Dec 18 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.0-1
+- Update to 0.9.0
+
 * Wed Sep 23 2026 Maomaokuxs <biyuanh@qq.com> - 0.8.1-1
 - Initial package (clone terra's package into biyuan/software)
