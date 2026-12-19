@@ -5,7 +5,7 @@
 
 Name:           flclash
 Version:        0.9.6
-Release:        3%{?dist}
+Release:        4%{?dist}
 Summary:        Cross-platform proxy client built with Flutter
 
 License:        GPL-3.0-only
@@ -77,6 +77,10 @@ fi
 %{_libexecdir}/flclash/
 
 %changelog
+* Sat Dec 19 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.6-4
+- Allow FlClashCore (init_t) relabelfrom/relabelto on tun_socket
+  (verified locally before packaging: zero AVC denials across restart)
+
 * Sat Dec 19 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.6-3
 - Add getopt/setopt to netlink_tcpdiag_socket allow (core sets sockopt
   on the diag socket, still denied after 0.9.6-2)
