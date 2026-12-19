@@ -1,5 +1,5 @@
 
-module flclash-tun 1.2;
+module flclash-tun 1.3;
 
 require {
 	type http_cache_port_t;
@@ -14,7 +14,7 @@ require {
 	class tun_socket create;
 	class rawip_socket create;
 	class icmp_socket create;
-	class netlink_tcpdiag_socket { create bind getattr setattr read write nlmsg_read nlmsg_write };
+	class netlink_tcpdiag_socket { create bind getattr setattr getopt setopt read write nlmsg_read nlmsg_write };
 }
 
 #============= init_t ==============
@@ -48,4 +48,4 @@ allow init_t us_cli_port_t:tcp_socket name_connect;
 allow init_t http_cache_port_t:tcp_socket name_connect;
 
 # find-process-mode: core looks up connection owners via sock_diag.
-allow init_t self:netlink_tcpdiag_socket { create bind getattr setattr read write nlmsg_read nlmsg_write };
+allow init_t self:netlink_tcpdiag_socket { create bind getattr setattr getopt setopt read write nlmsg_read nlmsg_write };
