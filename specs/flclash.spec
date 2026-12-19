@@ -5,7 +5,7 @@
 
 Name:           flclash
 Version:        0.9.6
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Cross-platform proxy client built with Flutter
 
 License:        GPL-3.0-only
@@ -77,6 +77,10 @@ fi
 %{_libexecdir}/flclash/
 
 %changelog
+* Sat Dec 19 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.6-2
+- Allow FlClashCore (init_t) netlink_tcpdiag_socket so find-process-mode
+  connection owner lookup is not blocked by SELinux
+
 * Fri Dec 18 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.6-1
 - Update to 0.9.6
 - Allow FlClashCore (init_t) name_connect to http_cache ports (e.g. 8080)
