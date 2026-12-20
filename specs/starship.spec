@@ -1,5 +1,5 @@
 Name:           starship
-Version:        1.28.0
+Version:        1.28.1
 Release:        1%{?dist}
 Summary:        Minimal, fast, customizable shell prompt
 
@@ -40,6 +40,9 @@ mkdir -p %{buildroot}%{_datadir}/fish/vendor_completions.d
 %{_datadir}/fish/vendor_completions.d/%{name}.fish
 
 %changelog
+* Sun Dec 20 2026 Maomaokuxs <biyuanh@qq.com> - 1.28.1-1
+- Update to 1.28.1
+
 * Mon Dec 07 2026 Maomaokuxs <biyuanh@qq.com> - 1.28.0-1
 - Update to 1.28.0
 * Tue Nov 10 2026 Maomaokuxs <biyuanh@qq.com> - 1.27.0-2
