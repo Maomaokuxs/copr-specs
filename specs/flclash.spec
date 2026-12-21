@@ -55,7 +55,7 @@ install -m 644 %{SOURCE3} %{buildroot}%{_sysconfdir}/udev/rules.d/99-flclash-tun
 install -m 755 %{SOURCE4} %{buildroot}%{_libexecdir}/flclash/flclash-tun-rule.sh
 
 %check
-desktop-file-validate %{buildroot}%{_datadir}/applications/FlClash.desktop
+desktop-file-validate %{buildroot}%{_datadir}/applications/com.follow.clash.desktop
 
 %post
 semodule -i %{_datadir}/selinux/packages/flclash-tun.pp 2>/dev/null || :
@@ -69,7 +69,7 @@ fi
 %license LICENSE
 %{_bindir}/FlClash
 %{_libdir}/flclash/
-%{_datadir}/applications/FlClash.desktop
+%{_datadir}/applications/com.follow.clash.desktop
 %{_datadir}/pixmaps/FlClash.png
 %{_datadir}/metainfo/
 %{_datadir}/selinux/packages/flclash-tun.pp
@@ -79,6 +79,7 @@ fi
 %changelog
 * Mon Dec 21 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.7-1
 - Update to 0.9.7
+- Adapt to upstream desktop file rename (com.follow.clash.desktop)
 
 * Sat Dec 19 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.6-4
 - Allow FlClashCore (init_t) relabelfrom/relabelto on tun_socket
