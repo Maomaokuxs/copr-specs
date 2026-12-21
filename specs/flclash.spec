@@ -4,8 +4,8 @@
 %global __provides_exclude ^(%{_datadir}/%{name}/.*\\.so)
 
 Name:           flclash
-Version:        0.9.6
-Release:        4%{?dist}
+Version:        0.9.7
+Release:        1%{?dist}
 Summary:        Cross-platform proxy client built with Flutter
 
 License:        GPL-3.0-only
@@ -77,6 +77,9 @@ fi
 %{_libexecdir}/flclash/
 
 %changelog
+* Mon Dec 21 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.7-1
+- Update to 0.9.7
+
 * Sat Dec 19 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.6-4
 - Allow FlClashCore (init_t) relabelfrom/relabelto on tun_socket
   (verified locally before packaging: zero AVC denials across restart)
