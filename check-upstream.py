@@ -24,6 +24,7 @@ import subprocess
 import sys
 import urllib.request
 import urllib.error
+import urllib.parse
 from concurrent.futures import ThreadPoolExecutor, wait
 from datetime import datetime
 
@@ -55,21 +56,33 @@ def cmp_ver(a, b):
 
 
 def latest_release_tag(owner, repo):
-    """有 release 的仓库，/releases/latest 会跳转到具体 tag。"""
+    """有 release 的仓库，/releases/latest 会跳转到具体 tag。
+
+    仓库改名/转移时第一跳是新地址的 /releases/latest，要跟随跳转链
+    （最多 5 跳防循环），只读第一跳会漏掉稳定版、回退到含预发布的 git tag。
+    """
     url = f"{GH}/{owner}/{repo}/releases/latest"
-    req = urllib.request.Request(url, headers=UA, method="HEAD")
-    try:
-        # 不跟跳转，自己读 Location
-        opener = urllib.request.build_opener(NoRedirect())
-        with opener.open(req, timeout=20) as r:
-            pass
-    except urllib.error.HTTPError as e:
-        loc = e.headers.get("Location", "")
+    opener = urllib.request.build_opener(NoRedirect())
+    for _ in range(5):
+        req = urllib.request.Request(url, headers=UA, method="HEAD")
+        try:
+            with opener.open(req, timeout=20) as r:
+                loc = r.headers.get("Location", "")
+        except urllib.error.HTTPError as e:
+            loc = e.headers.get("Location", "")
+            if not loc:
+                print(f"  ! {owner}/{repo} release 检查失败: {e}",
+                      file=sys.stderr)
+                return None
+        except Exception as e:
+            print(f"  ! {owner}/{repo} release 检查失败: {e}", file=sys.stderr)
+            return None
         m = re.search(r"/releases/tag/([^/]+)/?$", loc)
         if m:
             return m.group(1)
-    except Exception as e:
-        print(f"  ! {owner}/{repo} release 检查失败: {e}", file=sys.stderr)
+        if not loc:
+            return None
+        url = urllib.parse.urljoin(url, loc)
     return None
 
 
