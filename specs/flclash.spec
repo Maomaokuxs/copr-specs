@@ -9,10 +9,10 @@ Release:        1%{?dist}
 Summary:        Cross-platform proxy client built with Flutter
 
 License:        GPL-3.0-only
-URL:            https://github.com/chen08209/FlClash
-Source0:        https://github.com/chen08209/FlClash/releases/download/v%{version}/FlClash-%{version}-linux-amd64.rpm
+URL:            https://github.com/concord-net/FlClash
+Source0:        https://github.com/concord-net/FlClash/releases/download/v%{version}/FlClash-%{version}-linux-amd64.rpm
 Source1:        https://raw.githubusercontent.com/Maomaokuxs/copr-specs/main/assets/flclash/flclash-tun.te
-Source2:        https://raw.githubusercontent.com/chen08209/FlClash/main/LICENSE#/LICENSE
+Source2:        https://raw.githubusercontent.com/concord-net/FlClash/main/LICENSE#/LICENSE
 Source3:        https://raw.githubusercontent.com/Maomaokuxs/copr-specs/main/assets/flclash/99-flclash-tun.rules
 Source4:        https://raw.githubusercontent.com/Maomaokuxs/copr-specs/main/assets/flclash/flclash-tun-rule.sh
 
