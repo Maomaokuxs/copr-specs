@@ -1,6 +1,6 @@
 Name:           hyprlock
 Version:        0.9.8
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Hyprland screen locker
 
 License:        BSD-3-Clause
@@ -49,6 +49,9 @@ blur, background images, and per-monitor input fields.
 %{_datadir}/hypr/hyprlock.conf
 
 %changelog
+* Thu Dec 24 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.8-2
+- Rebuild against hyprgraphics 0.9.0
+
 * Fri Dec 11 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.8-1
 - Update to 0.9.8
 - Drop hyprgraphics 0.8.0 namespace patch (merged upstream in 0.9.8)
