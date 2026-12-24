@@ -1,5 +1,5 @@
 Name:           hyprgraphics
-Version:        0.8.0
+Version:        0.9.0
 Release:        1%{?dist}
 Summary:        Hyprland graphics / image loading library
 
@@ -57,6 +57,9 @@ Headers and pkg-config file for developing against hyprgraphics.
 %{_libdir}/pkgconfig/hyprgraphics.pc
 
 %changelog
+* Thu Dec 24 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.0-1
+- Update to 0.9.0
+
 * Sun Dec 06 2026 Maomaokuxs <biyuanh@qq.com> - 0.8.0-1
 - Update to 0.8.0
 
