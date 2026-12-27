@@ -1,5 +1,5 @@
 Name:           babry-gui
-Version:        0.8.1
+Version:        0.8.2
 Release:        1%{?dist}
 Summary:        Smart boundary-aware screenshot tool for Linux Wayland (with GUI workbench)
 
@@ -64,6 +64,9 @@ ln -s %{_libexecdir}/babry/babry-gui %{buildroot}%{_datadir}/babry/themes/defaul
 %{_datadir}/babry/themes/
 
 %changelog
+* Sun Dec 27 2026 Maomaokuxs <biyuanh@qq.com> - 0.8.2-1
+- Update to 0.8.2
+
 * Mon Dec 21 2026 Maomaokuxs <biyuanh@qq.com> - 0.8.1-1
 - Update to 0.8.1
 
