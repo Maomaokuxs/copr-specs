@@ -52,7 +52,7 @@ assets/<pkg>/           # 图标、LICENSE 等（spec 通过 raw.githubuserconte
 | hyprpicker | 0.4.8 | Hyprland 取色器 |
 | hyprland-protocols | 0.8.0 | Hyprland Wayland 协议扩展 |
 | jetbrainsmono-nerd-fonts | 3.5.1 | JetBrainsMono 图标字体 |
-| python3-materialyoucolor | 3.1.0 | Material You 纯 Python 算法库 |
+| python3-materialyoucolor | 3.1.2 | Material You 纯 Python 算法库 |
 | python3-screeninfo | 0.9.0 | 屏幕信息查询库 |
 | python3-imageio-ffmpeg | 0.8.2 | Python FFmpeg 封装（含静态二进制） |
 | sarasa-gothic-fonts | 1.0.44 | 更纱黑体 CJK 编程字体 |

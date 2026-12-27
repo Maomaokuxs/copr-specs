@@ -1,11 +1,11 @@
 Name:           python3-materialyoucolor
-Version:        3.1.0
+Version:        3.1.2
 Release:        1%{?dist}
 Summary:        Material You color generation in pure Python
 
 License:        MIT
 URL:            https://pypi.org/project/materialyoucolor/
-Source0:        https://files.pythonhosted.org/packages/59/8e/9f4cba4a77c7ffb50c6af8b618fcf1a7a300e3b3c7500d9b74025ebdee48/materialyoucolor-%{version}.tar.gz
+Source0:        https://files.pythonhosted.org/packages/e4/36/b7597f5b5dfc5c78ca12f745b357f15fb98e9da95128767def1eb91f4941/materialyoucolor-%{version}.tar.gz
 
 BuildRequires:  python3-devel
 BuildRequires:  python3-pip
@@ -37,6 +37,9 @@ from wallpapers.
 %{python3_sitearch}/materialyoucolor-%{version}*.dist-info/
 
 %changelog
+* Sun Dec 27 2026 Maomaokuxs <biyuanh@qq.com> - 3.1.2-1
+- Update to 3.1.2
+
 * Tue Nov 24 2026 Maomaokuxs <biyuanh@qq.com> - 3.1.0-1
 - Update to 3.1.0
 
