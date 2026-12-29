@@ -3,13 +3,13 @@
 %global __requires_exclude ^(libmpv|libflutter|libdart|libapp).*
 
 Name:           kazumi
-Version:        2.5.1
+Version:        2.5.2
 Release:        1%{?dist}
 Summary:        Rule-based anime streaming app with danmaku
 
 License:        GPL-3.0-only
 URL:            https://github.com/Predidit/Kazumi
-Source0:        https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_linux_2.5.1_amd64.tar.gz
+Source0:        https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_linux_2.5.2_amd64.tar.gz
 Source1:        https://raw.githubusercontent.com/Maomaokuxs/rpmbuild/main/assets/kazumi/kazumi-icon.png
 Source2:        https://raw.githubusercontent.com/Predidit/Kazumi/main/LICENSE#/LICENSE
 
@@ -62,6 +62,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/icons/hicolor/256x256/apps/%{name}.png
 
 %changelog
+* Tue Dec 29 2026 Maomaokuxs <biyuanh@qq.com> - 2.5.2-1
+- Update to 2.5.2
+
 * Thu Dec 24 2026 Maomaokuxs <biyuanh@qq.com> - 2.5.1-1
 - Update to 2.5.1
 
