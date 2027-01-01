@@ -1,4 +1,6 @@
-# rpmbuild
+# copr-specs
+
+这是我的 COPR 软件包 spec 仓库：各包的 .spec 与资产在此维护，构建发布到 COPR `biyuan/software`。
 
 **COPR：** `https://copr.fedorainfracloud.org/coprs/biyuan/software/`
 
