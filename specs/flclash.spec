@@ -1,11 +1,12 @@
 %global debug_package %{nil}
 %global __os_install_post %{nil}
 %global __arch_install_post %{nil}
-%global __provides_exclude ^(%{_datadir}/%{name}/.*\\.so)
+%global __provides_exclude_from ^%{_libdir}/%{name}/.*$
+%global __requires_exclude ^(libjvm|libflutter.*|libapp|libdart.*|lib.*_plugin|libsqlite3[.]so[(].*|libconcord.*|libnative).*
 
 Name:           flclash
 Version:        0.9.7
-Release:        1%{?dist}
+Release:        3%{?dist}
 Summary:        Cross-platform proxy client built with Flutter
 
 License:        GPL-3.0-only
@@ -77,6 +78,9 @@ fi
 %{_libexecdir}/flclash/
 
 %changelog
+* Sat Jan 02 2027 Maomaokuxs <biyuanh@qq.com> - 0.9.7-3
+- Exclude bundled libraries from Provides
+- Exclude bundled library requirements (libjvm/libffmpeg)
 * Mon Dec 21 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.7-1
 - Update to 0.9.7
 - Adapt to upstream desktop file rename (com.follow.clash.desktop)
