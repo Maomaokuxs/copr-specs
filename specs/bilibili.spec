@@ -1,10 +1,10 @@
 %global debug_package %{nil}
 %global __provides_exclude_from ^%{_libdir}/%{name}/.*$
-%global __requires_exclude ^(libmpv|libflutter|libdart|libapp).*
+%global __requires_exclude ^(libmpv|libflutter|libdart|libapp|libffmpeg|libvk_swiftshader|libvulkan|libEGL|libGLESv2).*
 
 Name:           bilibili
 Version:        1.21.2
-Release:        3%{?dist}
+Release:        4%{?dist}
 Summary:        Bilibili desktop client for Linux
 
 # 上游声明：MIT 仅覆盖项目脚本，客户端二进制版权归上海宽娱所有，
@@ -64,6 +64,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/icons/hicolor/256x256/apps/%{name}.png
 
 %changelog
+* Sat Jan 02 2027 Maomaokuxs <biyuanh@qq.com> - 1.21.2-4
+- Exclude bundled libraries from Provides
+- Exclude bundled Electron library requirements
 * Sat Jan 02 2027 Maomaokuxs <biyuanh@qq.com> - 1.21.2-3
 - Exclude bundled libraries from Provides
 * Mon Dec 28 2026 Maomaokuxs <biyuanh@qq.com> - 1.21.2-2
