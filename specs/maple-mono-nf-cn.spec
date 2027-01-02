@@ -1,5 +1,5 @@
 Name:           maple-mono-nf-cn
-Version:        8.0
+Version:        8.1
 Release:        1%{?dist}
 Summary:        Maple Mono NF CN coding font with CJK and icons
 
@@ -32,6 +32,9 @@ install -m 644 *.ttf %{buildroot}%{_datadir}/fonts/maple-mono-nf-cn/
 %{_datadir}/fonts/maple-mono-nf-cn/
 
 %changelog
+* Sat Jan 02 2027 Maomaokuxs <biyuanh@qq.com> - 8.1-1
+- Update to 8.1
+
 * Thu Dec 31 2026 Maomaokuxs <biyuanh@qq.com> - 8.0-1
 - Update to 8.0
 
