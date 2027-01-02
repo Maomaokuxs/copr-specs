@@ -1,6 +1,8 @@
+%global __provides_exclude_from ^%{_libdir}/(fcitx5|fcitx5-wetypex)/.*$
+%global __requires_exclude ^(libkqueue|libwetypexconfig).*
 Name:           fcitx5-wetypex
 Version:        3.0.2.689
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        WeTypeX native Linux input method for Fcitx5 (WeChat input method compatibility)
 
 License:        MIT AND curl AND ISC AND BSD-2-Clause AND Apache-2.0
@@ -110,6 +112,8 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/fcitx5-wetypex-settin
 %{_datadir}/licenses/fcitx5-wetypex/
 
 %changelog
+* Sat Jan 02 2027 Maomaokuxs <biyuanh@qq.com> - 3.0.2.689-2
+- Exclude bundled libraries from Provides
 * Sun Dec 06 2026 Maomaokuxs <biyuanh@qq.com> - 3.0.2.689-1
 - Update to upstream 3.0.2.689-1
 
