@@ -1,10 +1,10 @@
 %global debug_package %{nil}
-%global __provides_exclude ^(%{_libdir}/%{name}/.*\.so)
+%global __provides_exclude_from ^%{_libdir}/%{name}/.*$
 %global __requires_exclude ^(libEGL|libGLESv2|libffmpeg|libvk_swiftshader|libvulkan|libnode).*
 
 Name:           splayer-next
 Version:        1.2.1
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Cross-platform desktop music player with rich lyric support
 
 License:        AGPL-3.0-only
@@ -74,6 +74,8 @@ fi
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
 
 %changelog
+* Sat Jan 02 2027 Maomaokuxs <biyuanh@qq.com> - 1.2.1-2
+- Exclude bundled libraries from Provides
 * Thu Dec 03 2026 Maomaokuxs <biyuanh@qq.com> - 1.2.1-1
 - Update to 1.2.1
 
