@@ -1,10 +1,10 @@
 %global debug_package %{nil}
 %global __provides_exclude_from ^%{_libdir}/%{name}/.*$
-%global __requires_exclude ^(libmpv|libflutter|libdart|libapp|libjvm).*
+%global __requires_exclude ^(libmpv|libflutter.*|libdart.*|libapp|libjvm|lib.*_plugin|libech_http|libmedia_kit.*).*
 
 Name:           kazumi
 Version:        2.5.2
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        Rule-based anime streaming app with danmaku
 
 License:        GPL-3.0-only
@@ -62,7 +62,7 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/icons/hicolor/256x256/apps/%{name}.png
 
 %changelog
-* Sat Jan 02 2027 Maomaokuxs <biyuanh@qq.com> - 2.5.2-2
+* Sat Jan 02 2027 Maomaokuxs <biyuanh@qq.com> - 2.5.2-3
 - Exclude bundled libraries from Provides
 - Exclude bundled library requirements (libjvm/libffmpeg)
 * Tue Dec 29 2026 Maomaokuxs <biyuanh@qq.com> - 2.5.2-1
