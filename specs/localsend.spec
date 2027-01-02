@@ -1,11 +1,12 @@
 %global debug_package %{nil}
 %global __os_install_post %{nil}
 %global __arch_install_post %{nil}
-%global __provides_exclude ^(%{_libdir}/%{name}/.*\\.so)
+%global __provides_exclude_from ^%{_libdir}/%{name}/.*$
+%global __requires_exclude ^(libjvm|libflutter.*|libapp|libdart.*|lib.*_plugin|librust_lib_localsend_app).*
 
 Name:           localsend
 Version:        1.19.1
-Release:        1%{?dist}
+Release:        3%{?dist}
 Summary:        Open source cross-platform alternative to AirDrop
 
 License:        Apache-2.0
@@ -59,6 +60,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/org.localsend.localse
 %{_datadir}/icons/hicolor/
 
 %changelog
+* Sat Jan 02 2027 Maomaokuxs <biyuanh@qq.com> - 1.19.1-3
+- Exclude bundled libraries from Provides
+- Exclude bundled library requirements (libjvm/libffmpeg)
 * Mon Dec 14 2026 Maomaokuxs <biyuanh@qq.com> - 1.19.1-1
 - Update to 1.19.1
 
