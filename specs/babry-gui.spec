@@ -1,6 +1,7 @@
+%global __provides_exclude_from ^%{_datadir}/babry/.*$
 Name:           babry-gui
 Version:        0.9.1
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Smart boundary-aware screenshot tool for Linux Wayland (with GUI workbench)
 
 License:        Apache-2.0
@@ -64,6 +65,8 @@ ln -s %{_libexecdir}/babry/babry-gui %{buildroot}%{_datadir}/babry/themes/defaul
 %{_datadir}/babry/themes/
 
 %changelog
+* Sat Jan 02 2027 Maomaokuxs <biyuanh@qq.com> - 0.9.1-2
+- Exclude bundled libraries from Provides
 * Mon Dec 28 2026 Maomaokuxs <biyuanh@qq.com> - 0.9.1-1
 - Update to 0.9.1
 * Sun Dec 27 2026 Maomaokuxs <biyuanh@qq.com> - 0.8.2-1
