@@ -1,10 +1,10 @@
 %global debug_package %{nil}
-%global __provides_exclude ^(%{_libdir}/%{name}/.*\.so)
-%global __requires_exclude ^(libmpv|libflutter|libdart|libapp).*
+%global __provides_exclude_from ^%{_libdir}/%{name}/.*$
+%global __requires_exclude ^(libmpv|libflutter|libdart|libapp|libffmpeg|libvk_swiftshader|libvulkan|libEGL|libGLESv2).*
 
 Name:           splayer
 Version:        3.1.1
-Release:        2%{?dist}
+Release:        4%{?dist}
 Summary:        Cross-platform music player with word-by-word lyrics
 
 License:        AGPL-3.0-only
@@ -63,6 +63,8 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/icons/hicolor/256x256/apps/%{name}.png
 
 %changelog
+* Sat Jan 02 2027 Maomaokuxs <biyuanh@qq.com> - 3.1.1-4
+- Exclude bundled libraries from Provides
 * Tue Sep 22 2026 Maomaokuxs <biyuanh@qq.com> - 3.1.1-2
 - Enrich package metadata (summary, description, license)
 
