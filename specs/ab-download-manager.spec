@@ -1,9 +1,11 @@
 %global debug_package %{nil}
+%global __provides_exclude_from ^/opt/abdownloadmanager/.*$
+%global __requires_exclude ^(libawt|libfontmanager|libinstrument|libj2gss|libjaas|libjava|libjavajpeg|libjawt|libjimage|libjli|libjpackageapplauncheraux|libjsig|libjsound|libjvm|liblcms|libmlib_image|libnet|libnio|libprefs|libsimdsort|libskiko|libsplashscreen|libsyslookup|libverify|libwlsplashscreen|libzip).*
 %global jbr_dir jbrsdk_jcef-25.0.3-linux-x64-b508.4
 
 Name:           ab-download-manager
 Version:        1.11.4
-Release:        1%{?dist}
+Release:        3%{?dist}
 Summary:        A Download Manager that speeds up your downloads
 
 License:        Apache-2.0
@@ -79,6 +81,8 @@ ln -s ../../opt/abdownloadmanager/bin/ABDownloadManager %{buildroot}%{_bindir}/a
 /usr/bin/abdownloadmanager
 
 %changelog
+* Sat Jan 02 2027 Maomaokuxs <biyuanh@qq.com> - 1.11.4-3
+- Exclude bundled libraries from Provides
 * Sat Nov 14 2026 Maomaokuxs <biyuanh@qq.com> - 1.11.4-1
 - Update to 1.11.4
 * Thu Oct 15 2026 Maomaokuxs <biyuanh@qq.com> - 1.11.1-1
