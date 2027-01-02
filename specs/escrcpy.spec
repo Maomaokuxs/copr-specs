@@ -1,11 +1,12 @@
 %global debug_package %{nil}
 %global __os_install_post %{nil}
 %global __arch_install_post %{nil}
-%global __provides_exclude ^(%{_libdir}/%{name}/.*)
+%global __provides_exclude_from ^%{_libdir}/%{name}/.*$
+%global __requires_exclude ^(libffmpeg|libvk_swiftshader|libvulkan|libEGL|libGLESv2|libvips-cpp).*
 
 Name:           escrcpy
 Version:        3.3.1
-Release:        1%{?dist}
+Release:        3%{?dist}
 Summary:        Scrcpy GUI client powered by Electron
 
 License:        Apache-2.0
@@ -64,5 +65,7 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/escrcpy.desktop
 %{_datadir}/icons/hicolor/*/apps/escrcpy.png
 
 %changelog
+* Sat Jan 02 2027 Maomaokuxs <biyuanh@qq.com> - 3.3.1-3
+- Exclude bundled libraries from Provides
 * Sun Nov 08 2026 Maomaokuxs <biyuanh@qq.com> - 3.3.1-1
 - Initial package (repack official upstream deb)
